@@ -1,4 +1,4 @@
-{% set version = "0.1.0" %}
+{% set version = "0.3.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/immundata_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/immundata/immundata_{{ version }}.tar.gz
-  sha256: 2bd90ea733e366d68049b7a83e9cb2dcc0fd214d8e6e309772d0e1f3296a06fa
+  sha256: 3d0ec68a1e1b4354dd998704f02caeda93a15dce5b248fa4c78e0210f792055a
 
 build:
   number: 0
