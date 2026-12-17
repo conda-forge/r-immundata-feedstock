@@ -3,7 +3,7 @@
 
 package:
   name: r-immundata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3d0ec68a1e1b4354dd998704f02caeda93a15dce5b248fa4c78e0210f792055a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
